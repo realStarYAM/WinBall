@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WinBall – Dragon Ball x Windows</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Effects -->
+    <div class="bg-effects">
+        <div class="aura aura-vegeta"></div>
+        <div class="aura aura-goku"></div>
+        <div class="aura aura-freezer"></div>
+        <div class="aura aura-cell"></div>
+        <div class="aura aura-buu"></div>
+    </div>
+
+    <!-- Episode Selector -->
+    <div class="episode-selector">
+        <button class="episode-btn active" id="episodeVegeta" data-episode="vegeta">
+            👑 Vegeta (Win 3.1)
+        </button>
+        <button class="episode-btn" id="episodeGoku" data-episode="goku">
+            🍥 Goku (Win 95)
+        </button>
+        <button class="episode-btn" id="episodeGohan" data-episode="gohan">
+            📚 Gohan (Win 98)
+        </button>
+        <button class="episode-btn" id="episodeBuuVista" data-episode="buuVista">
+            💢 Goku &amp; Vegeta (Win Vista)
+        </button>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <h1 id="mainTitle">
+            <span class="dragon-ball-icon">🐉</span>
+            WinBall – Windows sur le PC de <span id="characterName">Vegeta</span>
+            <span class="dragon-ball-icon">🐉</span>
+        </h1>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Narrator Text -->
+        <div class="narrator" id="narrator">
+            Freezer s'approche et lance une installation…
+        </div>
+
+        <!-- CRT Monitor -->
+        <div class="monitor">
+            <div class="screen">
+                <!-- Windows 11 Screen -->
+                <div class="win11-screen" id="win11Screen">
+                    <div class="win11-logo">
+                        <div class="win11-squares">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <div class="win11-text">Windows 11</div>
+                    <div class="win11-loader">
+                        <div class="win11-dots">
+                            <span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <div class="win11-user" id="win11User">👤 Vegeta</div>
+                </div>
+
+                <!-- Installation Screen -->
+                <div class="install-screen" id="installScreen">
+                    <div class="install-window">
+                        <div class="install-title-bar">
+                            <span id="installTitle">⚙️ Installation de Windows 3.1</span>
+                            <div class="install-controls">
+                                <button class="install-btn-ctrl">−</button>
+                                <button class="install-btn-ctrl">□</button>
+                            </div>
+                        </div>
+                        <div class="install-content">
+                            <div class="install-icon">💾</div>
+                            <p class="install-text" id="installText">Préparation de l'installation...</p>
+                            <div class="install-progress-container">
+                                <div class="install-progress-bar" id="installProgressBar"></div>
+                            </div>
+                            <p class="install-percent" id="installPercent">0%</p>
+                            <button class="win31-button" id="cancelBtn">Annuler</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Windows 3.1 Desktop -->
+                <div class="win31-desktop" id="win31Desktop">
+                    <div class="win31-program-manager">
+                        <div class="win31-title-bar">
+                            <span>📁 Gestionnaire de programmes</span>
+                            <div class="win31-controls">
+                                <button class="win31-btn-ctrl">▼</button>
+                                <button class="win31-btn-ctrl">▲</button>
+                            </div>
+                        </div>
+                        <div class="win31-menu-bar">
+                            <span>Fichier</span>
+                            <span>Options</span>
+                            <span>Fenêtre</span>
+                            <span>?</span>
+                        </div>
+                        <div class="win31-icons">
+                            <div class="win31-icon">
+                                <div class="icon-img">📁</div>
+                                <span>Accessoires</span>
+                            </div>
+                            <div class="win31-icon">
+                                <div class="icon-img">🎮</div>
+                                <span>Jeux</span>
+                            </div>
+                            <div class="win31-icon">
+                                <div class="icon-img">⚙️</div>
+                                <span>Principal</span>
+                            </div>
+                            <div class="win31-icon">
+                                <div class="icon-img">📝</div>
+                                <span>Write</span>
+                            </div>
+                            <div class="win31-icon">
+                                <div class="icon-img">🧮</div>
+                                <span>Calc</span>
+                            </div>
+                            <div class="win31-icon">
+                                <div class="icon-img">💪</div>
+                                <span>Saiyan.exe</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Windows 95 Desktop -->
+                <div class="win95-desktop" id="win95Desktop">
+                    <div class="win95-wallpaper">
+                        <div class="win95-icons">
+                            <div class="win95-icon">
+                                <div class="win95-icon-img">
+                                    <img src="./image/icon_pc.png" alt="PC" class="desktop-icon-img"
+                                        onerror="this.outerHTML='💻';">
+                                </div>
+                                <span>Poste de<br>travail</span>
+                            </div>
+                            <div class="win95-icon">
+                                <div class="win95-icon-img">
+                                    <img src="./image/icon_trash.png" alt="Corbeille" class="desktop-icon-img"
+                                        onerror="this.outerHTML='🗑️';">
+                                </div>
+                                <span>Corbeille</span>
+                            </div>
+                            <div class="win95-icon">
+                                <div class="win95-icon-img">⚙️</div>
+                                <span>Panneau de<br>configuration</span>
+                            </div>
+                            <div class="win95-icon">
+                                <div class="win95-icon-img">🍥</div>
+                                <span>CapsuleCorp<br>.exe</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="win95-taskbar">
+                        <button class="win95-start-btn" id="win95StartBtn">
+                            <span class="win95-start-icon">
+                                <img src="./image/start95.png" alt="Start" class="start-btn-img"
+                                    onerror="this.outerHTML='🪟';">
+                            </span>
+                            Démarrer
+                        </button>
+                        <div class="win95-taskbar-divider"></div>
+                        <div class="win95-taskbar-items">
+                            <div class="win95-taskbar-item active">
+                                <span>Program Manager</span>
+                            </div>
+                        </div>
+                        <div class="win95-clock" id="win95Clock">12:00</div>
+                    </div>
+                    <!-- Start Menu -->
+                    <div class="win95-start-menu" id="win95StartMenu">
+                        <div class="win95-sidebar">
+                            <div class="win95-user-small">
+                                <span>👤</span>
+                                <span>Goku</span>
+                            </div>
+                        </div>
+                        <div class="win95-menu-items">
+                            <div class="win95-menu-item">
+                                <span>📁</span> Programmes
+                            </div>
+                            <div class="win95-menu-item">
+                                <span>📁</span> Documents
+                            </div>
+                            <div class="win95-menu-item">
+                                <span>⚙️</span> Paramètres
+                            </div>
+                            <div class="win95-menu-item">
+                                <span>🔍</span> Rechercher
+                            </div>
+                            <div class="win95-menu-item">
+                                <span>❓</span> Aide
+                            </div>
+                            <div class="win95-menu-item">
+                                <span>🏃</span> Exécuter...
+                            </div>
+                            <div class="win95-menu-divider"></div>
+                            <div class="win95-menu-item shutdown">
+                                <span>🔴</span> Arrêter
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Windows 98 Desktop -->
+                <div class="win98-desktop" id="win98Desktop">
+                    <div class="win98-wallpaper">
+                        <div class="win98-icons">
+                            <div class="win98-icon">
+                                <div class="win98-icon-img">
+                                    <img src="./image/icon_pc.png" alt="PC" class="desktop-icon-img"
+                                        onerror="this.outerHTML='💻';">
+                                </div>
+                                <span>Poste de<br>travail</span>
+                            </div>
+                            <div class="win98-icon">
+                                <div class="win98-icon-img">🌐</div>
+                                <span>Voisinage<br>réseau</span>
+                            </div>
+                            <div class="win98-icon">
+                                <div class="win98-icon-img">🔷</div>
+                                <span>Internet<br>Explorer</span>
+                            </div>
+                            <div class="win98-icon">
+                                <div class="win98-icon-img">
+                                    <img src="./image/icon_trash.png" alt="Corbeille" class="desktop-icon-img"
+                                        onerror="this.outerHTML='🗑️';">
+                                </div>
+                                <span>Corbeille</span>
+                            </div>
+                            <div class="win98-icon">
+                                <div class="win98-icon-img">📖</div>
+                                <span>Études<br>.exe</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="win98-taskbar">
+                        <button class="win98-start-btn" id="win98StartBtn">
+                            <span class="win98-start-icon">
+                                <img src="./image/start98.png" alt="Start" class="start-btn-img"
+                                    onerror="this.outerHTML='🪟';">
+                            </span>
+                            Démarrer
+                        </button>
+                        <div class="win98-quick-launch">
+                            <span class="quick-icon">🔷</span>
+                            <span class="quick-icon">📁</span>
+                            <span class="quick-icon">📧</span>
+                        </div>
+                        <div class="win98-taskbar-divider"></div>
+                        <div class="win98-taskbar-items">
+                            <div class="win98-taskbar-item active">
+                                <span>Bureau</span>
+                            </div>
+                        </div>
+                        <div class="win98-tray">
+                            <span class="tray-icon">🔊</span>
+                            <div class="win98-clock" id="win98Clock">12:00</div>
+                        </div>
+                    </div>
+                    <!-- Start Menu Win98 -->
+                    <div class="win98-start-menu" id="win98StartMenu">
+                        <div class="win98-sidebar">
+                            <div class="win98-sidebar-text">
+                                <span>Windows</span>
+                                <span class="win98-version">98</span>
+                            </div>
+                        </div>
+                        <div class="win98-menu-items">
+                            <div class="win98-menu-item">
+                                <span>📁</span> Programmes
+                                <span class="arrow">►</span>
+                            </div>
+                            <div class="win98-menu-item">
+                                <span>⭐</span> Favoris
+                                <span class="arrow">►</span>
+                            </div>
+                            <div class="win98-menu-item">
+                                <span>📁</span> Documents
+                                <span class="arrow">►</span>
+                            </div>
+                            <div class="win98-menu-item">
+                                <span>⚙️</span> Paramètres
+                                <span class="arrow">►</span>
+                            </div>
+                            <div class="win98-menu-item">
+                                <span>🔍</span> Rechercher
+                                <span class="arrow">►</span>
+                            </div>
+                            <div class="win98-menu-item">
+                                <span>❓</span> Aide
+                            </div>
+                            <div class="win98-menu-item">
+                                <span>🏃</span> Exécuter...
+                            </div>
+                            <div class="win98-menu-divider"></div>
+                            <div class="win98-menu-item">
+                                <span>📴</span> Déconnexion Gohan...
+                            </div>
+                            <div class="win98-menu-item shutdown">
+                                <span>🔴</span> Arrêter...
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Windows Vista Desktop -->
+                <div class="winvista-desktop" id="winVistaDesktop">
+                    <div class="winvista-wallpaper">
+                        <div class="winvista-icons">
+                            <div class="winvista-icon">
+                                <div class="winvista-icon-img">
+                                    <img src="./image/icon_pcvista.png" alt="Ordinateur" class="desktop-icon-img"
+                                        onerror="this.outerHTML='🖥️';">
+                                </div>
+                                <span>Ordinateur</span>
+                            </div>
+                            <div class="winvista-icon">
+                                <div class="winvista-icon-img">
+                                    <img src="./image/icon_trashvista.png" alt="Corbeille" class="desktop-icon-img"
+                                        onerror="this.outerHTML='🗑️';">
+                                </div>
+                                <span>Corbeille</span>
+                            </div>
+                            <div class="winvista-icon">
+                                <div class="winvista-icon-img">⚙️</div>
+                                <span>Panneau de<br>configuration</span>
+                            </div>
+                            <div class="winvista-icon">
+                                <div class="winvista-icon-img">🧬</div>
+                                <span>Fusion.exe</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="winvista-taskbar">
+                        <button class="winvista-start-btn" id="winVistaStartBtn" aria-label="Démarrer">
+                            <span class="winvista-orb">🪟</span>
+                        </button>
+                        <div class="winvista-taskbar-items">
+                            <div class="winvista-taskbar-item active">
+                                <span>Bureau</span>
+                            </div>
+                        </div>
+                        <div class="winvista-tray">
+                            <span class="tray-icon">🔔</span>
+                            <div class="winvista-clock" id="winVistaClock">12:00</div>
+                        </div>
+                    </div>
+
+                    <div class="winvista-start-menu" id="winVistaStartMenu">
+                        <div class="winvista-start-glass">
+                            <div class="winvista-start-user">
+                                <div class="pic">👤</div>
+                                <div class="name">Goku + Vegeta</div>
+                            </div>
+                            <div class="winvista-start-items">
+                                <div class="winvista-start-item"><span>📁</span> Documents</div>
+                                <div class="winvista-start-item"><span>🧭</span> Explorer</div>
+                                <div class="winvista-start-item"><span>⚙️</span> Panneau de configuration</div>
+                                <div class="winvista-start-item"><span>🔍</span> Rechercher</div>
+                            </div>
+                            <div class="winvista-start-footer">
+                                <button class="winvista-power" title="Arrêter">⏻</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UAC Modal (Vista) -->
+                <div class="uac-modal" id="uacModal" aria-hidden="true">
+                    <div class="uac-window" role="dialog" aria-modal="true" aria-label="UAC">
+                        <div class="uac-title-bar">
+                            <span>🛡️ Contrôle de compte d'utilisateur</span>
+                        </div>
+                        <div class="uac-content">
+                            <div class="uac-icon">🛡️</div>
+                            <div class="uac-body">
+                                <p class="uac-text">Windows a besoin de votre autorisation pour continuer l'installation
+                                    de Vista.</p>
+                                <div class="uac-buttons">
+                                    <button class="winvista-button" id="uacAllowBtn">Autoriser</button>
+                                    <button class="winvista-button danger" id="uacDenyBtn">Refuser</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Error Modal -->
+                <div class="error-modal" id="errorModal">
+                    <div class="error-window">
+                        <div class="error-title-bar">
+                            <span>❌ Erreur</span>
+                        </div>
+                        <div class="error-content">
+                            <div class="error-icon">🚫</div>
+                            <p id="errorMain">Accès refusé par Freezer.</p>
+                            <p class="error-sub" id="errorSub">"Tu ne peux pas échapper à ton destin."</p>
+                            <button class="win31-button" id="errorOkBtn">OK</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dialogue Window -->
+        <div class="dialogue-window" id="dialogueWindow">
+            <div class="window-title-bar">
+                <div class="window-title">
+                    <span class="icon">💬</span>
+                    WinBall Messenger
+                </div>
+                <div class="window-controls">
+                    <button class="window-btn">_</button>
+                    <button class="window-btn">□</button>
+                    <button class="window-btn">×</button>
+                </div>
+            </div>
+            <div class="window-content">
+                <div class="character-info">
+                    <div class="character-avatar vegeta" id="charAvatar">👑</div>
+                    <div class="character-name vegeta" id="charName">Vegeta</div>
+                </div>
+                <div class="dialogue-text" id="dialogueText"></div>
+                <div class="dialogue-progress" id="dialogueProgress"></div>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button class="win95-button" id="restartBtn" disabled>
+                <span class="icon">🔄</span>
+                Redémarrer le PC
+            </button>
+            <button class="win95-button" id="nextEpisodeBtn" style="display: none;">
+                <span class="icon">➡️</span>
+                Épisode suivant
+            </button>
+            <button class="win95-button sound-toggle" id="soundToggleBtn">
+                🔈 Son: ON
+            </button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
